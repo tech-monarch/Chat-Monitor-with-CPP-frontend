@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Thin scrollbar for chat window */
+.chat-scroll::-webkit-scrollbar       { width: 5px; }
+.chat-scroll::-webkit-scrollbar-track { background: #1e293b; }
+.chat-scroll::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
